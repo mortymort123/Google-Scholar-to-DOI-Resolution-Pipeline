@@ -1,0 +1,2 @@
+[console_scripts]
+scholar-doi-pipeline = scholar_doi_pipeline.cli:main
